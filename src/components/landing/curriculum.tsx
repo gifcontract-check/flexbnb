@@ -34,24 +34,24 @@ const modules = [
 
 export function Curriculum() {
   return (
-    <section className="py-12 md:py-24 lg:py-32 bg-accent text-accent-foreground">
+    <section id="curriculum" className="py-12 md:py-24 lg:py-32 bg-background text-foreground">
       <div className="container px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center space-y-4">
           <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">
             Un Programme Complet, de A à Z
           </h2>
-          <p className="text-accent-foreground/80 md:text-xl/relaxed">
-            Chaque module est une étape concrète vers votre réussite. Nous avons simplifié le complexe pour vous rendre l'ascension la plus fluide possible.
+          <p className="text-muted-foreground md:text-xl/relaxed">
+            Chaque module est une étape concrète vers votre réussite.
           </p>
         </div>
         <div className="mt-12 mx-auto max-w-4xl">
           <Accordion type="single" collapsible className="w-full" defaultValue="item-0">
             {modules.map((item, index) => (
-              <AccordionItem value={`item-${index}`} key={index} className="border-accent-foreground/20">
+              <AccordionItem value={`item-${index}`} key={index} className="border-border">
                 <AccordionTrigger className="text-left text-lg hover:no-underline font-semibold">
                   {item.title}
                 </AccordionTrigger>
-                <AccordionContent className="text-accent-foreground/80">
+                <AccordionContent className="text-muted-foreground">
                   {item.content}
                 </AccordionContent>
               </AccordionItem>

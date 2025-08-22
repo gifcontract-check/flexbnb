@@ -6,6 +6,7 @@ import { Testimonials } from "@/components/landing/testimonials";
 import { Faq } from "@/components/landing/faq";
 import { CtaSection } from "@/components/landing/cta-section";
 import { Footer } from "@/components/landing/footer";
+import { InteractiveCalculator } from "@/components/landing/interactive-calculator";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
         <Testimonials />
         <Faq />
         <CtaSection />
+        <InteractiveCalculator />
       </main>
       <Footer />
     </div>
