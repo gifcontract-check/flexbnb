@@ -13,7 +13,7 @@ export function Hero() {
             Générez des revenus passifs et investissez dans l'immobilier sans acheter de bien.
           </p>
           <div>
-            <a href="#cta">
+            <a href="https://shop.beacons.ai/flexbnb/b4dd91fc-9038-4ecb-8fdc-1eadd25690b6?pageViewSource=lib_view&referrer=https%3A%2F%2Fbeacons.ai%2Fflexbnb&show_back_button=true" target="_blank" rel="noopener noreferrer">
                 <Button size="lg" className="h-12 text-base px-8">
                 Commencer Maintenant
                 <ArrowRight className="ml-2 h-5 w-5" />

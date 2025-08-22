@@ -44,6 +44,24 @@ const testimonials = [
     name: "Clara G.",
     role: "Mère au foyer",
     stars: 4.5
+  },
+  {
+    quote: "Le module sur les aspects légaux m'a sauvé de beaucoup d'erreurs. C'est la base pour se lancer sereinement.",
+    name: "Marc V.",
+    role: "Jeune diplômé",
+    stars: 5
+  },
+  {
+    quote: "J'étais sceptique au début, mais les résultats sont là. J'ai pu quitter mon job et je vis de la sous-location.",
+    name: "Émilie R.",
+    role: "Ancienne employée de bureau",
+    stars: 5
+  },
+  {
+    quote: "Une approche vraiment intelligente de l'immobilier. Pas besoin de crédit bancaire, c'est ce qui m'a convaincu.",
+    name: "Kevin F.",
+    role: "Développeur web",
+    stars: 4.5
   }
 ];
 

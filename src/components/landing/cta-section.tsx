@@ -9,7 +9,9 @@ export function CtaSection() {
             <p className="max-w-2xl text-lg text-muted-foreground">
               Arrêtez de rêver à la liberté financière et commencez à la construire aujourd'hui.
             </p>
-            <Button size="lg" className="h-14 text-lg px-10">Je m'inscris maintenant !</Button>
+            <a href="https://shop.beacons.ai/flexbnb/b4dd91fc-9038-4ecb-8fdc-1eadd25690b6?pageViewSource=lib_view&referrer=https%3A%2F%2Fbeacons.ai%2Fflexbnb&show_back_button=true" target="_blank" rel="noopener noreferrer">
+              <Button size="lg" className="h-14 text-lg px-10">Je m'inscris maintenant !</Button>
+            </a>
           </div>
       </div>
     </section>
