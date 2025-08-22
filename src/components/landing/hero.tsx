@@ -6,7 +6,7 @@ export function Hero() {
     <section className="bg-background">
       <div className="container px-4 md:px-6">
         <div className="mx-auto max-w-4xl text-center py-24 md:py-32 lg:py-40 space-y-6">
-          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl font-headline">
+          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl font-headline bg-gradient-to-r from-primary to-blue-400 bg-clip-text text-transparent">
             Maîtrisez la Sous-Location et Créez Votre Liberté Financière
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground">

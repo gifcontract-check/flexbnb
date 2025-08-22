@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'Airbnb Sublease Mastery',
+  title: 'FlexBnB',
   description: 'Devenez un expert de la sous-location Airbnb et atteignez la liberté financière. Formation en ligne complète pour générer des revenus passifs.',
 };
 

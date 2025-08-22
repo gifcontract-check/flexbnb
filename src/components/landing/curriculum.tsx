@@ -7,29 +7,41 @@ import {
 
 const modules = [
   {
-    title: "Module 1: Les Fondamentaux de la Sous-Location",
-    content: "Comprendre le business model, l'analyse du marché, le potentiel de revenus, et les aspects légaux et contractuels essentiels."
+    title: "Module 1: Comprendre ce que tu t'apprêtes à construire",
+    content: "Analyse du modèle économique, potentiel du marché, et comment définir une stratégie gagnante dès le départ."
   },
   {
-    title: "Module 2: Trouver et Sécuriser les Meilleurs Biens",
-    content: "Techniques de recherche avancées, négociation avec les propriétaires, et signature de contrats de sous-location bétons."
+    title: "Module 2: Les fondations légales et les règles à connaître",
+    content: "Maîtrisez les aspects juridiques de la sous-location pour opérer en toute sérénité et conformité."
   },
   {
-    title: "Module 3: Aménagement et Photographie Professionnelle",
-    content: "Optimiser l'espace pour maximiser les revenus, conseils de décoration à petit budget, et techniques de photographie qui font vendre."
+    title: "Module 3: Trouver le bon bien à sous-louer",
+    content: "Les critères essentiels pour dénicher les perles rares et les zones à plus fort potentiel de rentabilité."
   },
   {
-    title: "Module 4: Création et Optimisation de votre Annonce Airbnb",
-    content: "Rédiger un titre accrocheur, une description persuasive, et paramétrer votre annonce pour une visibilité maximale."
+    title: "Module 4: Convaincre les propriétaires (avec scripts)",
+    content: "Approches et argumentaires clés en main pour obtenir l'accord des propriétaires en toute confiance."
   },
   {
-    title: "Module 5: Stratégies de Prix Dynamiques et Gestion des Réservations",
-    content: "Maîtriser les outils de tarification pour maximiser vos profits et automatiser la gestion des réservations et de la communication."
+    title: "Module 5: Créer une annonce Airbnb qui cartonne",
+    content: "Techniques de copywriting, photographie et optimisation pour rendre votre annonce irrésistible."
   },
   {
-    title: "Module 6: Excellence Opérationnelle et Satisfaction Client",
-    content: "Processus de check-in/check-out, gestion du nettoyage, et comment obtenir des avis 5 étoiles à chaque séjour."
+    title: "Module 6: Automatiser la gestion des biens",
+    content: "Mettez en place des systèmes pour gérer vos locations à distance et libérer votre temps."
   },
+  {
+    title: "Module 7: Gérer les voyageurs et éviter les galères",
+    content: "Communication, service client et astuces pour garantir des séjours parfaits et des avis 5 étoiles."
+  },
+  {
+    title: "Module 8: Booster sa rentabilité",
+    content: "Stratégies de tarification dynamique, services additionnels et optimisation fiscale pour maximiser vos profits."
+  },
+  {
+    title: "Bonus: Plan d'action précis pour se lancer",
+    content: "Votre checklist étape par étape pour passer à l'action et sécuriser votre premier bien en quelques semaines."
+  }
 ];
 
 export function Curriculum() {
