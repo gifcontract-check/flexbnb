@@ -14,7 +14,7 @@ export function Hero() {
           </p>
           <div>
             <a href="https://shop.beacons.ai/flexbnb/b4dd91fc-9038-4ecb-8fdc-1eadd25690b6?pageViewSource=lib_view&referrer=https%3A%2F%2Fbeacons.ai%2Fflexbnb&show_back_button=true" target="_blank" rel="noopener noreferrer">
-                <Button size="lg" className="h-12 text-base px-8">
+                <Button size="lg" className="h-12 text-base px-8 transition-transform duration-300 hover:scale-105">
                 Commencer Maintenant
                 <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>

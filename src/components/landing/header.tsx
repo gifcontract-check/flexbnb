@@ -34,7 +34,7 @@ export function Header() {
             </a>
             <div className="hidden md:flex items-center justify-end">
                 <a href="#cta" rel="noopener noreferrer">
-                    <Button>Rejoindre</Button>
+                    <Button className="transition-transform duration-300 hover:scale-105">Rejoindre</Button>
                 </a>
             </div>
             <div className="md:hidden w-10 h-10" />
