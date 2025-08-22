@@ -13,7 +13,9 @@ export function Header() {
             <a href="#testimonials" className="text-sm font-medium text-muted-foreground transition-colors hover:text-primary">Témoignages</a>
             <a href="#faq" className="text-sm font-medium text-muted-foreground transition-colors hover:text-primary">FAQ</a>
         </nav>
-        <Button>Rejoindre</Button>
+        <a href="#cta">
+            <Button>Rejoindre</Button>
+        </a>
       </div>
     </header>
   );

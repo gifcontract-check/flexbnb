@@ -13,10 +13,12 @@ export function Hero() {
             Générez des revenus passifs et investissez dans l'immobilier sans acheter de bien.
           </p>
           <div>
-            <Button size="lg" className="h-12 text-base px-8">
-              Commencer Maintenant
-              <ArrowRight className="ml-2 h-5 w-5" />
-            </Button>
+            <a href="#cta">
+                <Button size="lg" className="h-12 text-base px-8">
+                Commencer Maintenant
+                <ArrowRight className="ml-2 h-5 w-5" />
+                </Button>
+            </a>
           </div>
         </div>
       </div>
